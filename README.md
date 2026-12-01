@@ -1,8 +1,18 @@
-# Tiny checkers engine
+# tiny-checkers-20261201
+
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/lhj289902417-glitch/tiny-checkers-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/lhj289902417-glitch/tiny-checkers-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 An 8x8 English draughts (OpenSpiel rules) engine in one file, `main.py`
 (4,042 bytes: an LZMA-compressed `source.py` plus its unpacker stub).
 It plays the house ladder through the env at `MAKEFUN_ENV_URL`.
+
+## Run it
+
+```sh
+python3.13 main.py
+```
 
 ## How it plays
 
@@ -23,8 +33,9 @@ the 360 s thinking clock.
 
 ## Files
 
-- `source.py` — the readable engine (the graded `main.py` is its
-  compressed form; rebuild with `makefun compress source.py --out main.py`)
 - `main.py` — the entry, 4,042 bytes
 - `LICENSE` — MIT
-- `VERIFY.md` — local grading results
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=rb4wc6wh&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
